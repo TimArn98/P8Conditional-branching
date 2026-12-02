@@ -1,5 +1,5 @@
 // Variables
-const birthYear = 2000;
+let birthYear = 2000;
 const currentYear = 2024;
 let favoriteNumber = 21
 
