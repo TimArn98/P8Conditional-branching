@@ -1,6 +1,6 @@
 // Variables
 let birthYear = 2000;
-const currentYear = 2024;
+const currentYear = 2026;
 let favoriteNumber = 21
 
 // Rules
@@ -11,7 +11,6 @@ const maxTeenagerAge = 19;
 const ageOfPerson = currentYear - birthYear;
 console.log("Person Age: " + ageOfPerson);
 let isGreater = ageOfPerson > favoriteNumber;
-let ifOdd = true;
 
 
 let isChild = ageOfPerson <= maxChildAge && ageOfPerson >= 0;
@@ -32,8 +31,8 @@ if (isGreater) {
 } else {
   console.log("the greater number is " + favoriteNumber);
 }
-if (ifOdd) {
-  console.log("Your favorite number is odd")
+if (favoriteNumber % 10 === 0) {
+  console.log("Your favorite number is even");
 } else {
-  console.log("Your favorite number is even")
+  console.log("Your favorite number is odd");
 }
