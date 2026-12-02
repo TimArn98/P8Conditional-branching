@@ -5,7 +5,7 @@ let favoriteNumber = 21
 
 // Rules
 const maxChildAge = 9;
-const maxTeenagerAge = 19;
+const maxTeenagerAge = 18;
 
 // Logic
 const ageOfPerson = currentYear - birthYear;
