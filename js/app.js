@@ -27,11 +27,11 @@ if (isAdult) {
   console.log ("You are a child")
 }
 if (isGreater) {
-  console.log("the greater number is " + ageOfPerson);
+  console.log("the greater number is: " + ageOfPerson);
 } else {
-  console.log("the greater number is " + favoriteNumber);
+  console.log("the greater number is: " + favoriteNumber);
 }
-if (favoriteNumber % 10 === 0) {
+if (favoriteNumber % 2 === 0) {
   console.log("Your favorite number is even");
 } else {
   console.log("Your favorite number is odd");
