@@ -20,9 +20,13 @@ let isTeenager = ageOfPerson > maxChildAge && ageOfPerson <= maxTeenagerAge;
 
 let isAdult = ageOfPerson > maxTeenagerAge;
 
-console.log("Is A Child: " + isChild);
-console.log("Is A Teenager: " + isTeenager);
-console.log("Is An Adult: " + isAdult);
+if (isAdult) {
+  console.log ("You are an adult")
+} else if (isTeenager) {
+  console.log ("You are a teenager")
+} else if (isChild) {
+  console.log ("You are a child")
+}
 if (isGreater) {
   console.log("the greater number is " + ageOfPerson);
 } else {
