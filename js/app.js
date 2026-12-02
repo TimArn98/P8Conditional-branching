@@ -25,6 +25,8 @@ if (isAdult) {
   console.log ("You are a teenager")
 } else if (isChild) {
   console.log ("You are a child")
+} else {
+  console.log("You are a time traveler")
 }
 if (isGreater) {
   console.log("the greater number is: " + ageOfPerson);
